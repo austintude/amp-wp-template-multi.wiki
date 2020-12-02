@@ -8,5 +8,7 @@ Aspects included in this wiki to assist you are:
 
 For ideas on what can be accomplished with this theme, you can visit any one of these sites that were built using it:
 [All American Roofing](https://allamericanroofer.com)
+[The Barnabas Connection](https://barnabasconnects.org)
+[Central Texas Theatre Academy](https://centextheatre.org)
 
 
