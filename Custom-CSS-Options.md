@@ -6,10 +6,10 @@ The bulk of these pre-built CSS modifications are added directly to the element 
 Standard Pre-built CSS selectors that can be added to any Gutenberg block element's Additional CSS are:
 * [padding](#padding)
 * [margin](#margin)
-* fullWidth
-* maxHeightDesktop
-* showOnDesktop
-* showOnMobile
+* [fullWidth](#fullwidth)
+* [maxHeight](#maxheight)
+* [showOnDesktop](#showon)
+* [showOnMobile](#showon)
 
 Non-Standard Pre-built CSS selectors that are intended to be added to Specific block elements are:
 * testimonialWrapper
