@@ -112,6 +112,53 @@ Thus:
 
 ***
 
+## <a name="maxheight">maxHeight</a>
+
+### _TL;DR_
+
+* **maxHeight**
+* **maxHeight5**
+* **maxHeight10**
+* **maxHeight15**
+etc
+* **maxHeight50**
+* **maxHeightDesktop5**
+* **maxHeightDesktop10**
+etc
+* **maxHeightDesktop50**
+* **maxHeightMobile5**
+* **maxHeightMobile10**
+etc
+* **maxHeightMobile50**
+
+You can customize the max-height of [any block element](#screenshots) by adding any multiple of five (#) from 5 to 50 after the term maxHeight [maxHeight+#].
+
+For example: **maxHeight15** adds `max-height: 15rem` to the block element.
+
+Thus:
+**maxHeightDesktop25** will add `@media screen and (min-width: 48.1em) { max-height: 25rem; }` to the element when accessed by a tablet and desktop devices only but would keep the max-height default all mobile viewports. 
+
+[top^](#top)
+
+***
+
+## <a name="showon">showOnDesktop or showOnMobile</a>
+
+### _TL;DR_
+
+* **showOnDesktop**
+* **showOnMobile**
+
+You can limit which block is shown on desktop/tablet devices or mobile devices. This is most typically used on `<html>` blocks that cannot otherwise be modified with @media queries. 
+
+For example: when using an `iframe` in the `<html>` block to show a third-party-hosted landing-page/contact-form (like mailmunch.com) to the block element, you may need to provide alternative width and height parameters to make the iframe more 'mobile-responsive'. Therefore, you may find that you need to use two separate <html> blocks - one for mobile and one for tablets and desktops. In this use case, add the **showOnDesktop** to the Additional CSS for the iframe that has one width/height setting for tablets and desktops, and add **showOnMobile** to the other iframe block's Additional CSS. 
+
+This will add `@media screen and (min-width: 48.1em) { display: none; }` to the 'showOnMobile' block and `@media screen and (max-width: 48em) { display: grid; }` to the showOnDesktop block. It will also add the converse for the opposing selectors, so each iframe will only show on either the mobile viewport OR the tablet/desktop viewports but NOT BOTH.
+			
+
+[top^](#top)
+
+***
 
 <a name="screenshots">Screenshots</a>
 ![Additional CSS Gutenberg Block Element](https://github.com/austintude/amp-wp-template-multi/blob/master/assets/images/src/additional-CSS-classes-block-level-customizations.png)
