@@ -12,8 +12,8 @@ Standard Pre-built CSS selectors that can be added to any Gutenberg block elemen
 * [showOnMobile](#showon)
 
 Non-Standard Pre-built CSS selectors that are intended to be added to Specific block elements are:
-* testimonialWrapper
-* numberBlock
+* [testimonialWrapper](#testimonialwrapper)
+* [multiWrapper](#multiwrapper)
 
 ## <a name="padding">Padding</a>
 
@@ -159,6 +159,29 @@ This will add `@media screen and (min-width: 48.1em) { display: none; }` to the 
 [top^](#top)
 
 ***
+
+## <a name="testimonialwrapper">Testimonial Wrapper</a>
+
+### _TL;DR_
+
+* **testimonialWrapper**
+
+Apply this to the [Additional CSS element](#screenshots) for the reusable block ['Testimonial Slider'](https://testimonials-reusable-block) to adjust the margins and max-height at the block level that cannot be implemented from within the shortcode used to pull the data from the Custom Field 'Testimonials'.
+
+[top^](#top)
+
+***
+
+## <a name="multiWrapper">MultiWrapper</a>
+
+### _TL;DR_
+
+* **multiWrapper**
+
+Apply this to the [Additional CSS element](#screenshots) for the reusable block ['Animated Number Block'](https://animated-number-block) to adjust the margins and max-height at the block level that cannot be implemented from within the shortcode as it is embeded in a 'Heading' block.
+
+[top^](#top)
+
 
 <a name="screenshots">Screenshots</a>
 ![Additional CSS Gutenberg Block Element](https://github.com/austintude/amp-wp-template-multi/blob/master/assets/images/src/additional-CSS-classes-block-level-customizations.png)
