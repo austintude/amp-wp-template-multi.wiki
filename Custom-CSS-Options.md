@@ -4,8 +4,8 @@ The bulk of these pre-built CSS modifications are added directly to the element 
 ![Additional CSS Gutenberg Block Element](https://github.com/austintude/amp-wp-template-multi/blob/master/assets/images/src/additional-CSS-classes-block-level-customizations.png)
 ***
 Standard Pre-built CSS selectors that can be added to any Gutenberg block element's Additional CSS are:
-* [Padding](#padding)
-* margin
+* [padding](#padding)
+* [margin](#margin)
 * fullWidth
 * maxHeightDesktop
 * showOnDesktop
