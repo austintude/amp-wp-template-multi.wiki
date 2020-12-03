@@ -35,7 +35,7 @@ etc...
 * **# == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4** 
 
 
-You can customize the padding of any block element by adding any whole numbers (#) from 0 to 4 - and a decimal can be added using the underscore - after the term padding or a [padding+Location+#].
+You can customize the padding of [any block element](#screenshots) by adding any whole numbers (#) from 0 to 4 - and a decimal can be added using the underscore - after the term padding or a [padding+Location+#].
 
 For example: **padding4** adds `padding-top:10rem; padding-right:4rem; padding-bottom:4rem; padding-left:4rem` to the block element.
 
@@ -74,7 +74,7 @@ etc...
 etc... 
 * **# == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4**
 
-You can customize the margin of any block element by adding any whole numbers (#) from 0 to 4 - and a decimal can be added using the underscore - after the term margin or a [margin+Location+(Neg)#].
+You can customize the margin of [any block element](#screenshots) by adding any whole numbers (#) from 0 to 4 - and a decimal can be added using the underscore - after the term margin or a [margin+Location+(Neg)#].
 
 For example: **margin4** adds `margin-top:10rem; margin-right:4rem; margin-bottom:4rem; margin-left:4rem` to the block element.
 
