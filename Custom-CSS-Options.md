@@ -178,7 +178,7 @@ Apply this to the [Additional CSS element](#screenshots) for the reusable block 
 
 * **multiWrapper**
 
-Apply this to the [Additional CSS element](#screenshots) for the reusable block ['Animated Number Block'](https://animated-number-block) to adjust the margins and max-height at the block level that cannot be implemented from within the shortcode as it is embeded in a 'Heading' block.
+Apply this to the [Additional CSS element](#screenshots) for the reusable block ['Animated Number Block'](https://animated-number-block) to adjust the margins and max-height at the block level that cannot be implemented from within the shortcode as it is embedded in a 'Heading' block.
 
 [top^](#top)
 
