@@ -22,7 +22,19 @@ Non-Standard Pre-built CSS selectors that are intended to be added to Specific b
 
 ### _TL;DR_
 
-**padding#, paddingLeft#, paddingRight#, paddingTop#, paddingBottom#, paddingLeft#, paddingMobile#, paddingLeftMobile#, etc..., paddingDesktop#, paddingRightDesktop#, etc... # == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4** 
+* **padding#**
+* **paddingLeft#**
+* **paddingRight#**
+* **paddingTop#**
+* **paddingBottom#**
+* **paddingLeft#**
+* **paddingMobile#** 
+* **paddingLeftMobile#**
+etc...
+* **paddingDesktop#**
+* **paddingRightDesktop#**
+etc...
+* **# == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4** 
 
 ***
 
@@ -48,7 +60,23 @@ Thus:
 
 ### _TL;DR_
 
-**margin#, marginLeft#, marginRight#, marginTop#, marginBottom#, marginNeg#, marginLeft#, marginLeftNeg#, marginMobile#, marginLeftMobile#, marginLeftMobileNeg# etc..., marginDesktop#, marginRightDesktop#, marginRightDesktopNeg#, etc... # == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4** 
+* **margin#**
+* **marginLeft#**
+* **marginRight#**
+* **marginTop#**
+* **marginBottom#**
+* **marginNeg#**
+* **marginLeft#**
+* **marginLeftNeg#**
+* **marginMobile#**
+* **marginLeftMobile#**
+* **marginLeftMobileNeg#** 
+etc...
+* **marginDesktop#**
+* **marginRightDesktop#**
+* **marginRightDesktopNeg#**
+etc... 
+* **# == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4**
 
 ***
 
