@@ -22,7 +22,7 @@ Non-Standard Pre-built CSS selectors that are intended to be added to Specific b
 
 ### _TL;DR_
 
-**padding#, paddingLeft#, paddingRight#, paddingTop#, paddingBottom#, paddingNeg#, paddingLeft#, paddingMobile#, paddingLeftMobile#, etc..., paddingDesktop#, paddingRightDesktop#, etc... # == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4** 
+**padding#, paddingLeft#, paddingRight#, paddingTop#, paddingBottom#, paddingLeft#, paddingMobile#, paddingLeftMobile#, etc..., paddingDesktop#, paddingRightDesktop#, etc... # == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4** 
 
 ***
 
@@ -38,4 +38,32 @@ Furthermore, you can further customize to specific device viewport by adding Des
 Thus:
 
 **paddingBottomMobile3** will add `@media screen and (max-width: 48em) { padding-bottom: 3rem; }` to the block element.
+
+***
+
+## <a name="margin">Margin</a>
+
+
+***
+
+### _TL;DR_
+
+**margin#, marginLeft#, marginRight#, marginTop#, marginBottom#, marginNeg#, marginLeft#, marginLeftNeg#, marginMobile#, marginLeftMobile#, marginLeftMobileNeg# etc..., marginDesktop#, marginRightDesktop#, marginRightDesktopNeg#, etc... # == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4** 
+
+***
+
+
+You can customize the margin of any block element by adding any whole numbers (#) from 0 to 4 - and a decimal can be added using the underscore - after the term margin or a [margin+Location+(Neg)#].
+
+For example: **margin4** adds `margin-top:10rem; margin-right:4rem; margin-bottom:4rem; margin-left:4rem` to the block element.
+
+Whereas **marginLeft3_2** adds `margin-left:3.2rem;` to the block element.
+
+Furthermore, you can further customize to specific device viewport by adding Desktop or Mobile [margin+Location+Viewport+(Neg)+#]
+
+Thus:
+
+**marginBottomMobileNeg3** will add `@media screen and (max-width: 48em) { margin-bottom: -3rem; }` to the block element.
+
+***
 
