@@ -1,7 +1,7 @@
 # Custom Pre-Built CSS Options
 The general layout for this site is pre-determined but we have left room for customizations that are intended to provide sufficient opportunity for MOST layout needs.
 The bulk of these pre-built CSS modifications are added directly to the element of a Page or Post at the Block Level within the standard Gutenberg block builder in WordPress to the Advanced CSS field.
-![Additional CSS Gutenberg Block Element](https://github.com/austintude/amp-wp-template-multi/blob/master/assets/images/src/additional-CSS-classes-block-level-customizations.png)
+[See Screenshots of Additional CSS Gutenberg Block Element](#screenshots)
 ***
 Standard Pre-built CSS selectors that can be added to any Gutenberg block element's Additional CSS are:
 * [padding](#padding)
@@ -18,8 +18,6 @@ Non-Standard Pre-built CSS selectors that are intended to be added to Specific b
 ## <a name="padding">Padding</a>
 
 
-***
-
 ### _TL;DR_
 
 * **padding#**
@@ -35,8 +33,6 @@ etc...
 * **paddingRightDesktop#**
 etc...
 * **# == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4** 
-
-***
 
 
 You can customize the padding of any block element by adding any whole numbers (#) from 0 to 4 - and a decimal can be added using the underscore - after the term padding or a [padding+Location+#].
@@ -55,8 +51,6 @@ Thus:
 
 ## <a name="margin">Margin</a>
 
-
-***
 
 ### _TL;DR_
 
@@ -78,9 +72,6 @@ etc...
 etc... 
 * **# == 0, 0_1, 0_2, 0_3 --> 3_8, 3_9, 4**
 
-***
-
-
 You can customize the margin of any block element by adding any whole numbers (#) from 0 to 4 - and a decimal can be added using the underscore - after the term margin or a [margin+Location+(Neg)#].
 
 For example: **margin4** adds `margin-top:10rem; margin-right:4rem; margin-bottom:4rem; margin-left:4rem` to the block element.
@@ -95,3 +86,5 @@ Thus:
 
 ***
 
+<a name="screenshots">Screenshots</a>
+![Additional CSS Gutenberg Block Element](https://github.com/austintude/amp-wp-template-multi/blob/master/assets/images/src/additional-CSS-classes-block-level-customizations.png)
