@@ -90,5 +90,28 @@ Thus:
 
 ***
 
+## <a name="fullwidth">fullWidth</a>
+
+### _TL;DR_
+
+* **fullWidth**
+* **fullWidthDesktop**
+* **fullWidthMobile**
+
+One item that is customizable from within the Customizer is the site-wide margin (applied to the 'main' section of the Pages and Posts).
+
+For example, in the Customizer, you might select a site-wide margin of 10vw for Desktop/Tablet viewports and 5vw for Mobile viewports. Also, you may wish to override this customization at the block level for specific blocks only.
+
+To do this, you can add: **fullWidth ** to the [Additional CSS section in the 'Advanced' field](#screenshots) in the block editor which will add `margin-left: 0; margin-right: 0; width: 100vw;` to the block which will cause that item only to fill the viewport from side-to-side.
+This choice can be applied at the viewport level by adding either Desktop or Mobile to the fullWidth class selector.
+
+Thus:
+**fullWidthMobile** will add `@media screen and (max-width: 48em) { margin-left: 0; margin-right: 0; width: 100vw; }` to the element when accessed by a mobile device only but would keep the site-wide margins set in the Customizer for all tablet and desktop viewports. 
+
+[top^](#top)
+
+***
+
+
 <a name="screenshots">Screenshots</a>
 ![Additional CSS Gutenberg Block Element](https://github.com/austintude/amp-wp-template-multi/blob/master/assets/images/src/additional-CSS-classes-block-level-customizations.png)
