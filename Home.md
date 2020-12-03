@@ -1,7 +1,7 @@
 # Using the AMP for WordPress Multi theme
 Here you will find documentation intended to help you fully harness the power that can be found within the AMP for WordPress Multi theme.
 Aspects included in this wiki to assist you are: 
-* AMP-CSS
+* [AMP-CSS](https://github.com/austintude/amp-wp-template-multi/wiki/Custom-CSS-Options)
 * Shortcodes
 * Reusable Blocks 
 * Customizer Options
