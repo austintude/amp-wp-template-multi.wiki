@@ -12,7 +12,7 @@ The AMP for WordPress Multi theme requires only two third-party plugins to be fu
 * [Yoast SEO](https://wordpress.org/plugins/wordpress-seo/) - for all things SEO (free version has been sufficient for all my needs)
 
 ## Recommended Plugin for further customization
-* [Custom Post-Type UI plugin](https://wordpress.org/plugins/custom-post-type-ui/)
+* [Custom Post-Type UI](https://wordpress.org/plugins/custom-post-type-ui/) - this theme has several pre-built custom post types, but if you find you need more post types, this is the tool for you
 
 ## Recommended Plugins for Internationalization
 * [TranslatePress – Translate Multilingual sites](https://wordpress.org/plugins/translatepress-multilingual/) - for ease of translating the entire site into multiple languages
