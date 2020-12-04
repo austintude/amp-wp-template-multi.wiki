@@ -1,9 +1,9 @@
 # Required and Recommended Plugins
 The AMP for WordPress Multi theme requires only two third-party plugins to be fully functional and four further recommended plugins for addressing SEO and Security best-practice issues.
 
-## Required Plugins:<sup>[1](#myfootnote1)</sup>
+## Required Plugins:
 * [AMP for WordPress](https://wordpress.org/plugins/amp/)
-* [Advanced Custom Fields PRO](https://wordpress.org/plugins/advanced-custom-fields/) 
+* [Advanced Custom Fields PRO](https://wordpress.org/plugins/advanced-custom-fields/) <sup>[1](#myfootnote1)</sup>
 
 
 
