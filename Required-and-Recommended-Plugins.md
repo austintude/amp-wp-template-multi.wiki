@@ -1,9 +1,10 @@
 # Required and Recommended Plugins
 The AMP for WordPress Multi theme requires only two third-party plugins to be fully functional and four further recommended plugins for addressing SEO and Security best-practice issues.
 
-## Required Plugins:
+## Required Plugins:<sup>[1](#myfootnote1)</sup>
 * [AMP for WordPress](https://wordpress.org/plugins/amp/)
-* [Advanced Custom Fields PRO](https://wordpress.org/plugins/advanced-custom-fields/)(^1)
+* [Advanced Custom Fields PRO](https://wordpress.org/plugins/advanced-custom-fields/) 
+
 
 
 ## Recommended Plugins for SEO and Security
@@ -20,5 +21,5 @@ The AMP for WordPress Multi theme requires only two third-party plugins to be fu
 
 
 ***
+<a name="myfootnote1">1</a>: The theme comes pre-packaged with (at publication) the most current version of the ACF Pro plugin available; however, if you require updates (for security reasons) you will need to acquire a pro-account with ACF OR, send me a proof-of-purchase receipt less than 12 months old, and I will provide you with the license key. Please be advised that I can only provide this to any paid account and can only promise such provision for any time within the first calendar year of purchase. Please contact me directly for this by completing a contact form on my site [Austintatious Design](https://austintatiousdesign.co).
 
-[^1]: The theme comes pre-packaged with the (at publication) most current version of the ACF Pro plugin available; however, if you require updates (for security reasons) you will need to acquire a pro-account with ACF OR, send me a proof-of-purchase receipt less than 12 months old, and I will provide you with the license key. Please be advised that I can only provide this to any paid account and can only promise such provision for any time within the first calendar year of purchase. Please contact me directly for this by completing a contact form on my site [Austintatious Design](https://austintatiousdesign.co).
