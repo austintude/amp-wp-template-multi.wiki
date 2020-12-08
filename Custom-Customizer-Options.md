@@ -69,4 +69,47 @@ Panels where additional customizations have been created include:
 
 ***
 
-<a name="headerimage">Header Image</a>
+## <a name="headerimage">Header Image</a>
+### Hero Carousel Bar
+Display Hero Carousel: **IMPORTANT**, if you select this option, the new images are pulled from the 'Hero Carousel Images' post type in the WordPress Dashboard - _located just below 'Contact Items'_; whereas, the default (no carousel) hero image is either pulled from the 'Current Header' selector in the Customizer (depending on further settings) AND/OR from the Page/Post Featured Image.
+### Display YouTube video
+Display YouTube video overlay on or instead of Hero image. 
+Options include:
+* No Video _this is the default selection_
+* Video ONLY (no Hero Image)
+* Video AND Hero Image
+### Display Customized Hero
+Options include:
+* None
+* Front-Page Only _(if selected, the browser will default to the page/post featured image and fall-back to the Customized Hero option if not available)_
+* All Pages _(if selected, the browser will default to the post featured image and fall-back to the Customized Hero option if not available)_
+* All Posts _(if selected, the browser will default to the page featured image and fall-back to the Customized Hero option if not available)_
+* All Pages and Posts _this is the default selection_
+* Front-Page and Posts Only _(if selected, the browser will default to the page featured image (except for the Front-Page which will use the Customized Hero selection) and fall-back to the Customized Hero option if not available)_
+### YouTube video ID
+YouTube video to overlay on Hero image on: _paste the ID in the provided text field - it should look something like '**ndpSqDqhBXY**' (no quotes)_
+### Customized Clip Path
+Display Customized Clip Path overlay on Hero image.
+Options include:
+* Default Clip _removes 'clips' the bottom section of the hero image_
+* Wave _adds a little wave to the bottom section of the hero image_
+* None _no clip_
+### CTAs in Hero Location
+If you are NOT using the Carousel Hero Images (CHI) option, you can toggle the addition of CTAs (added to the custom post type '[CTA Links](#ctalinks)' in the WP dashboard.
+If you ARE using the CHI then CTAs are added to each individual [Carousel Hero Image](#carouselhero) added to the custom post type by the same name.
+By selecting the use of CTAs in the hero here, you can further refine where in the hero section you want them to appear.
+Options include:
+* Left Grid
+* Center Grid
+* Right Grid
+### Site Title Grid/No Grid (Default)
+This selector performs two functions:
+1. It toggles the 'grid css layout' for the hero text and CTAs. If left at the default, the Title, Tag and CTAs all default to a center-aligned layout.
+2. If you want to differentiate where each of the three (Title, Tag and CTAs) are located in the hero section, you must select the option Grid.
+Options include:
+* Grid
+* No Grid _default selection_
+### Site Title Location
+
+
+
