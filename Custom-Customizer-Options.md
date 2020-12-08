@@ -110,6 +110,16 @@ Options include:
 * Grid
 * No Grid _default selection_
 ### Site Title Location
-
+IF Site Title Grid selector (above) is set to 'Gird', then the location of the Site Title can be set here.
+Options include:
+* Left Grid
+* Center Grid
+* Right Grid
+### Site Tagline Location
+IF Site Title Grid selector (above) is set to 'Gird', then the location of the Site Title can be set here.
+Options include:
+* Left Grid
+* Center Grid
+* Right Grid
 
 
