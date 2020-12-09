@@ -161,3 +161,22 @@ Choose your preferred flavor
 Choose your preferred flavor
 
 
+***
+
+## <a name="globalmods">Global Styles Modifications Section</a>
+### Modify Global Styles
+### Highlight Font Family
+### Global Font Family
+### Global Font Text Size
+### Global Font Line Height
+### Global Content Width
+### "Desktop" Left & Right Margins
+### "Mobile" Left & Right Margins
+### Desktop Hero height adjustment
+### Desktop logo height adjustment
+### Global Font Color
+### Global Primary Font Color
+### Global Secondary Font Color
+### Global Link Color
+### Global Visited Link Color
+### Global Active Link Color
