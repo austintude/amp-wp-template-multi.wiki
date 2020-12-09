@@ -1,0 +1,1 @@
+# Custom Post Types in the AMP for WordPress Multi theme
