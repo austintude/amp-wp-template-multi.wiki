@@ -6,6 +6,7 @@ Aspects included in this wiki to assist you are:
 * [Custom-CSS](https://github.com/austintude/amp-wp-template-multi/wiki/Custom-CSS-Options)
 * [Reusable Blocks](https://github.com/austintude/amp-wp-template-multi/wiki/Reusable-Blocks)
 * [Shortcodes](https://github.com/austintude/amp-wp-template-multi/wiki/Shortcodes)
+* [Custom Post Types](https://github.com/austintude/amp-wp-template-multi/wiki/Custom-Post-Types)
 
 For ideas on what can be accomplished with this theme, you can visit any one of these sites that were built using it:
 * [All American Roofing](https://allamericanroofer.com)
