@@ -164,8 +164,14 @@ Choose your preferred flavor
 ***
 
 ## <a name="globalmods">Global Styles Modifications Section</a>
+The customizations available in this panel are all 'global' adjustments. Some items are modified at the block level so these customizations will be overwritten under those circumstances. However, in many instances, they are not. In other cases (like the site-wide fonts) are determined here.
 ### Modify Global Styles
+Modify Global Styles like font family, sizes and colors : (Please note, that many of these items - font-size, color, etc - are manually determined within the block so may not change as a result of these modifications)
+Options included:
+* No Modifications _default_
+* Yes Modifications _must be selected for a few other Customizations from different panels for those to function as well_
 ### Highlight Font Family
+Type font name in full Capitalized Words With Spaces (where needed)
 ### Global Font Family
 ### Global Font Text Size
 ### Global Font Line Height
