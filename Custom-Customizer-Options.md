@@ -131,17 +131,33 @@ Options include:
 * Lazy-load on _default_
 * Lazy-load off
 ### Secondary Top Bar
-Display secondary top menu bar in desktop view. If you want the Top Menu Bar added above the standard menu bar, choose the 'Yes' selection. The information that populates the Top Menu Bar is pulled directly from the custom post type ['Contact Items'](#contactitems)  
+Display secondary top menu bar in desktop view. If you want the Top Menu Bar added above the standard menu bar, choose the 'Yes' selection. The information that populates the Top Menu Bar is pulled directly from the custom post type ['Contact Items'](#contactitems). The left half pulls the phone number and address and the right side pulls the social networks.
+Options include:
+* No Top Bar _default_
+* Yes Top Bar
 ### Top Nav Bar Font-Size adjustment
+The default font-size for the Secondary Top Bar Nav is .8rem. 
 ### top_bar Text Color
+Choose your preferred flavor
 ### top_bar Anchor Text Color
+Choose your preferred flavor
 ### top_bar Background Color
+Choose your preferred flavor
 ### Nav Bar Background Color
+Choose your preferred flavor
 ### Main Nav Text Color
+Choose your preferred flavor
 ### Main Nav Current Selected Page Color
+Choose your preferred flavor
 ### Current Selected Page Gradient Underline Starting Color
+Choose your preferred flavor
 ### Current Selected Page Gradient Underline Ending Color
+Choose your preferred flavor
 ### Main Nav Dropdown Background Color
+Choose your preferred flavor
 ### Main Nav Dropdown Hover Background Color
+Choose your preferred flavor
 ### Main Nav Dropdown Text Hover Color
+Choose your preferred flavor
+
 
