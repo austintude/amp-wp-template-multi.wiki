@@ -1,4 +1,4 @@
-# The Custom Customizer Options Explained
+# <a name="top">The Custom Customizer Options Explained</a>
 
 This theme incorporates several customizations built into the AMP for WordPress Multi theme Customizer that are intended to facilitate many of the anticipated modifications that you are likely to want.
 
@@ -122,6 +122,7 @@ Options include:
 * Center Grid
 * Right Grid
 
+[top^](#top)
 ***
 
 ## <a name="themeoptions">Theme Options</a>
@@ -160,7 +161,7 @@ Choose your preferred flavor
 ### Main Nav Dropdown Text Hover Color
 Choose your preferred flavor
 
-
+[top^](#top)
 ***
 
 ## <a name="globalmods">Global Styles Modifications Section</a>
