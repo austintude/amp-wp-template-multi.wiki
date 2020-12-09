@@ -122,4 +122,26 @@ Options include:
 * Center Grid
 * Right Grid
 
+***
+
+## <a name="themeoptions">Theme Options</a>
+### Lazy-load images
+Lazy-loading images means images are loaded only when they are in view. Improves performance, but can result in content jumping around on slower connections.
+Options include:
+* Lazy-load on _default_
+* Lazy-load off
+### Secondary Top Bar
+Display secondary top menu bar in desktop view. If you want the Top Menu Bar added above the standard menu bar, choose the 'Yes' selection. The information that populates the Top Menu Bar is pulled directly from the custom post type ['Contact Items'](#contactitems)  
+### Top Nav Bar Font-Size adjustment
+### top_bar Text Color
+### top_bar Anchor Text Color
+### top_bar Background Color
+### Nav Bar Background Color
+### Main Nav Text Color
+### Main Nav Current Selected Page Color
+### Current Selected Page Gradient Underline Starting Color
+### Current Selected Page Gradient Underline Ending Color
+### Main Nav Dropdown Background Color
+### Main Nav Dropdown Hover Background Color
+### Main Nav Dropdown Text Hover Color
 
